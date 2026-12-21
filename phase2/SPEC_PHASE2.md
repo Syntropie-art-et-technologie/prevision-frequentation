@@ -24,13 +24,9 @@ le même schéma de sortie (`output/previsions.csv`).
 
 ## Compétences mobilisées
 
-Brendon Lucas Pereira da Silva, data scientist senior : prévision et
-séries temporelles (son terrain historique — prévision de consommation
-quotidienne par télémétrie, erreur réduite de 4 % à 0,8 % chez
-Supergasbras), XGBoost sur séries temporelles industrielles avec
-ingénierie des variables et validation chronologique (Instituto
-Atlântico), pipelines MLflow / Docker / FastAPI, industrialisation
-Python et cloud. Cadre : service contracté via Syntropie, rémunération
+Prévision et séries temporelles, XGBoost sur séries temporelles
+industrielles avec ingénierie des variables et validation chronologique,
+pipelines MLflow / Docker / FastAPI, industrialisation Python et cloud. Cadre : service contracté via Syntropie, rémunération
 garantie, intervention séquencée après signature ; travail d'ingénierie
 distante sur données agrégées, synthétiques ou anonymisées.
 

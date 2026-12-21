@@ -2,8 +2,7 @@
 
 Ce module fixe les contrats d'interface que la phase 2 implémente dans le
 cadre du service contracté. Il décrit la forme des échanges ; la réalisation
-mobilise les compétences de Brendon Lucas Pereira da Silva, data scientist
-senior : modélisation XGBoost, ingénierie des variables temporelles,
+mobilise les compétences de modélisation XGBoost, ingénierie des variables temporelles,
 validation chronologique, intervalles de prévision, suivi d'expériences
 MLflow et exposition par API FastAPI.
 
@@ -38,7 +37,7 @@ def construire_variables(historique, calendrier):
     Renvoie une liste de dicts de variables, une par jour cible.
     """
     raise ModeleAvanceNonImplemente(
-        "Phase 2 : réalisée par Brendon dans le cadre du service contracté.")
+        "Phase 2 : modèle avancé, dans le cadre du service contracté.")
 
 
 def entrainer_valider(variables, cible, fenetres):
@@ -47,10 +46,10 @@ def entrainer_valider(variables, cible, fenetres):
     Renvoie un dict {mae_par_fenetre, importance_variables, run_mlflow}.
     """
     raise ModeleAvanceNonImplemente(
-        "Phase 2 : réalisée par Brendon dans le cadre du service contracté.")
+        "Phase 2 : modèle avancé, dans le cadre du service contracté.")
 
 
 def prevoir(modele, variables_futures):
     """Prévisions et intervalles à 80 % et 95 % pour l'horizon demandé."""
     raise ModeleAvanceNonImplemente(
-        "Phase 2 : réalisée par Brendon dans le cadre du service contracté.")
+        "Phase 2 : modèle avancé, dans le cadre du service contracté.")

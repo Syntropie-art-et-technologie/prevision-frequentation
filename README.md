@@ -20,7 +20,6 @@ L'offre **O3 « Prévision, capacité et décision »** du chantier, et le proto
 ### Phasage
 
 - **Phase 1 — Jackson Cardoso Leite + IA (ce démonstrateur).** Audit des historiques, référence statistique simple fonctionnelle, évaluation chronologique contre témoins, intervalles à 80 %, maquette du tableau de pilotage : le diagnostic complet, livrable sur les données du lieu.
-- **Phase 2 — Brendon Lucas Pereira da Silva, data scientist senior, dans le cadre d'un service contracté à rémunération garantie.** Ses compétences portent le modèle avancé spécifié dans `phase2/` : **XGBoost** et ingénierie des variables temporelles, **validation chronologique** en rolling origin, intervalles calibrés, suivi d'expériences **MLflow**, exposition **FastAPI**, industrialisation Python/cloud. Son parcours porte exactement ce geste : prévision de consommation quotidienne par télémétrie avec erreur réduite de 4 % à 0,8 %, modèles XGBoost sur séries temporelles industrielles. Son intervention démarre à la signature du contrat de service.
 
 ### Architecture
 
